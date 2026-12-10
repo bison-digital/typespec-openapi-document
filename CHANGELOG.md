@@ -8,6 +8,14 @@ published types; a patch will not. The **emitted output is part of the API**, a 
 `document.gen.ts` exports, or to the specifier it imports, is a change a consumer feels, and is
 treated as such here rather than as an implementation detail.
 
+## [0.7.0] - 2026-12-10
+
+**Breaking: requires TypeSpec `1.18`.** The peer ranges move to `^1.18.0` for `@typespec/compiler`
+and `@typespec/openapi3`, and `^0.88.0` for `@typespec/versioning`. The suite runs against `1.18`
+alone, so a range admitting `1.17` would claim what nothing checks. The emitted `document.gen.ts` is
+still the document `@typespec/openapi3` publishes, unchanged by this package; a project moving to
+`1.18` sees what `1.18` changed in that document.
+
 ## [0.6.1] - 2026-10-22
 
 A patch: the emitted `document.gen.ts` is unchanged.

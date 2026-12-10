@@ -27,6 +27,8 @@ jobs:
           cache: pnpm
 
       - run: pnpm install --frozen-lockfile
+      # **No known advisory goes unanswered.** It fails on any advisory the lockfile resolves.
+      - run: pnpm audit
       - run: pnpm build
 
       # The suite compiles TypeSpec with the real compiler, runs `@typespec/openapi3` beside this
